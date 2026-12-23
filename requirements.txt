@@ -1,0 +1,8 @@
+Text
+Requirements · TXT
+# Versions with which the scripts were tested (Python 3.13).
+# Newer versions will most likely work as well.
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.3
+pandas==3.0.5
