@@ -61,3 +61,13 @@ symmetries.
   edge number.
 - `decisive_rt` (orange edge) is stored only if the River and Ranked Pairs
   winners differ, so it is empty for Type III.
+
+## Note on AI assistance
+
+This README, the documentation (module and function descriptions, comments),
+the wording of all printed output and figure labels, and the uniform
+restructuring of the scripts (including the helper module `reporting.py` and
+the rewritten `families.py`) were produced with the help of an AI assistant
+(Claude, Anthropic; December 2026). The results of the voting methods, the
+databases and the figures were checked against the author's original
+implementation and were identical.
